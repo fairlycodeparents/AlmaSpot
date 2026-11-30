@@ -1,3 +1,10 @@
+## [4.7.111](https://github.com/fairlycodeparents/AlmaSpot/compare/4.7.110...4.7.111) (2026-11-30)
+
+### Dependency updates
+
+- **core-deps:** update dependencies ([#468](https://github.com/fairlycodeparents/AlmaSpot/issues/468)) ([3c37c8f](https://github.com/fairlycodeparents/AlmaSpot/commit/3c37c8f385ab01af9eb6ab6e3a6d5f73a34d08e7))
+- **deps:** update node.js to v26 ([#465](https://github.com/fairlycodeparents/AlmaSpot/issues/465)) ([156a94d](https://github.com/fairlycodeparents/AlmaSpot/commit/156a94dfe319548fb9fa707833892856fa15dd4d))
+
 ## [4.7.110](https://github.com/fairlycodeparents/AlmaSpot/compare/4.7.109...4.7.110) (2026-11-09)
 
 ### Dependency updates
