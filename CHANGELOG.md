@@ -1,3 +1,9 @@
+## [4.7.112](https://github.com/fairlycodeparents/AlmaSpot/compare/4.7.111...4.7.112) (2026-12-07)
+
+### Bug Fixes
+
+- **deps:** update github.com/vaiton/unibocalendar digest to e268ace ([#469](https://github.com/fairlycodeparents/AlmaSpot/issues/469)) ([e93e1f0](https://github.com/fairlycodeparents/AlmaSpot/commit/e93e1f06c620547c51cd281b74563954fc6da315))
+
 ## [4.7.111](https://github.com/fairlycodeparents/AlmaSpot/compare/4.7.110...4.7.111) (2026-11-30)
 
 ### Dependency updates
