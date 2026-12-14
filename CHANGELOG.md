@@ -1,3 +1,9 @@
+## [4.7.113](https://github.com/fairlycodeparents/AlmaSpot/compare/4.7.112...4.7.113) (2026-12-14)
+
+### Dependency updates
+
+- **core-deps:** update dependencies ([#470](https://github.com/fairlycodeparents/AlmaSpot/issues/470)) ([d0b5d04](https://github.com/fairlycodeparents/AlmaSpot/commit/d0b5d0435c68def06dfc51da31eb405929ea9452))
+
 ## [4.7.112](https://github.com/fairlycodeparents/AlmaSpot/compare/4.7.111...4.7.112) (2026-12-07)
 
 ### Bug Fixes
