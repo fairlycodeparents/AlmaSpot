@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	github.com/VaiTon/unibocalendar v0.4.3-0.20261203231534-e268acef8cf5
 	github.com/cartabinaria/unibo-go v0.5.2
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/patrickmn/go-cache v2.1.0+incompatible
 )
 
@@ -37,9 +37,9 @@ require (
 	go.mongodb.org/mongo-driver/v2 v2.10.1 // indirect
 	go.uber.org/mock v0.6.0 // indirect
 	golang.org/x/arch v0.33.0 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
 	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
