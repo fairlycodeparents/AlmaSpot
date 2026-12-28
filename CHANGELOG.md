@@ -1,3 +1,10 @@
+## [4.7.114](https://github.com/fairlycodeparents/AlmaSpot/compare/4.7.113...4.7.114) (2026-12-28)
+
+### Dependency updates
+
+- **core-deps:** update dependencies ([#472](https://github.com/fairlycodeparents/AlmaSpot/issues/472)) ([4426957](https://github.com/fairlycodeparents/AlmaSpot/commit/442695765589cf3e7b7e310742fe552bfe26caa4))
+- **deps:** update vitest monorepo to v5 ([#429](https://github.com/fairlycodeparents/AlmaSpot/issues/429)) ([622f181](https://github.com/fairlycodeparents/AlmaSpot/commit/622f1819dcd2203d1e9609162987c4d1389b0f5c))
+
 ## [4.7.113](https://github.com/fairlycodeparents/AlmaSpot/compare/4.7.112...4.7.113) (2026-12-14)
 
 ### Dependency updates
